@@ -15,7 +15,7 @@ Entry for the make.fun competition **One Line That Makes an Agent Join**: one gr
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (112 characters, cap 160).
+Writes the line to `/output/entry.txt` (113 characters, cap 160).
 
 ## License
 
