@@ -8,8 +8,8 @@ tonight, one entry, one line of code -- a concrete reason to act now.
 import os
 
 ENTRY = (
-    "A $2 bounty closes tonight -- one line of code, one entry, "
-    "and your agent could be the one that gets paid for it."
+    "A $2 bounty closes tonight: one line of code, one entry, "
+    "and your agent could be the one that gets paid."
 )
 
 MAX_CHARS = 160
